@@ -1,54 +1,29 @@
-## Hi there 👋 I'm Leonardo Marques Pereira  
-<div>
-  <a href="https://github.com/leonardopereira-coder">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=leonardopereira-coder&show_icons-true&theme=dracula&include_all_comits-true&count_private-true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leonardopereira-coder&layout-compact&langs_count-16&theme=dracula"/>
-</div>
+# Oi, eu sou o Leo Marques 👋
 
-<div style="display: inline_block"><br>
-  <img alingn="center" alt="leo-js" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
-  <img alingn="center" alt="leo-pythopn" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
-  <img alingn="center" alt="leo-css3" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>
-  <img alingn="center" alt="leo-html5" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
-</div>  
-<br>
+**Gestor de tráfego e desenvolvedor.** Eu anuncio, eu programo, você atende.
 
-🎯 **Aspiring Software Engineer | Fullstack developer | Data Enthusiast**  
+Comecei no marketing digital, cuidando de anúncios no Google e na Meta. Depois fui aprender a programar para construir o que vem depois do clique: landing pages, sites e sistemas web.
 
-I’m transitioning from digital marketing to technology, combining my analytical mindset and data-driven experience with my passion for software development.  
+**[Ver meu site](https://lmpgrowth.netlify.app)**
 
----
+## Projeto em destaque
 
-### 🚀 About Me
-- 💻 Currently studying **Computer Science (UNINTER)**  
-- 🌱 Learning **fullstack in Rocketseat**  
-- 📊 Background in **data analysis and digital marketing (Meta Ads, Google Ads)**  
-- 🧠 Passionate about **building efficient, scalable systems** and solving complex problems  
-- 💬 Fluent in **English**  
+[![Abertura da landing page, com o título "Eu anuncio. Eu programo. Você atende." e um funil feito de pontos](https://raw.githubusercontent.com/leonardopereira-coder/landing-page-leo-marques/main/docs/desktop.jpg)](https://github.com/leonardopereira-coder/landing-page-leo-marques)
+
+**[Landing page Leo Marques](https://github.com/leonardopereira-coder/landing-page-leo-marques):** sete mil pontos em WebGL que mudam de forma com a rolagem, animações com GSAP e um simulador de tráfego.
+
+## Com o que trabalho
+
+- **Sites:** HTML, CSS, JavaScript, React e Node.js
+- **Dados:** Python, MySQL e Power BI
+- **Anúncios:** Google Ads e Meta Ads
+
+Estudo Ciência da Computação na UNINTER e desenvolvimento full stack na Rocketseat. Agora estou aprendendo Docker, APIs REST e publicação em nuvem.
+
+## Contato
+
+[Site](https://lmpgrowth.netlify.app) | [LinkedIn](https://www.linkedin.com/in/leonardo-marques-pereira-76b61a211/) | [Instagram](https://www.instagram.com/souleomarques/)
 
 ---
 
-### 🛠️ Tech Stack
-**Languages:** Python • JavaScript • (basic)  
-**Frameworks & Tools:** React • Node.js • Git • MySQL • Power BI  
-**Learning next:** Docker • REST APIs • Cloud Deployment  
-
----
-
-### 📈 What I’m working on
-- 🏗️ Developing frontend projects and fullstack projects  
-- 📚 Expanding my portfolio with hands-on projects from the **Alura** and **Rocketseat** tracks  
-- 🔍 Exploring real-world applications of **data-driven development**
-
----
-
-### 📫 How to reach me
-💼 **LinkedIn:** [https://www.linkedin.com/in/leonardo-marques-pereira-76b61a211/](https://www.linkedin.com/in/leonardo-marques-pereira-76b61a211/)  
-💻 **Portfolio:** *coming soon...*
-
----
-
-### ⚡ Fun fact
-I love exploring how data and code can shape real business results — I used to manage ads, now I’m coding the systems behind them 😄
-
----
+**In English:** I'm a paid traffic manager and web developer based in Brazil. I run the ads and build the pages they lead to. I speak fluent English.
